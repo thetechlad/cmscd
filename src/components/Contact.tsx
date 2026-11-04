@@ -22,7 +22,7 @@ const Contact = ({ asPage = false }: { asPage?: boolean }) => {
     setSubmitting(true);
     try {
       await createLead({ formType: "contact", sourcePath: window.location.pathname, ...data });
-      toast({ title: "Message sent", description: "We'll be in touch within 4 hours." });
+      toast({ title: "Message sent", description: "We'll be in touch soon." });
       track("form_submit", { form: "contact", timeline: data.timeline });
       setData({ name: "", email: "", company: "", message: "", timeline: "ASAP" });
     } catch {
@@ -51,7 +51,7 @@ const Contact = ({ asPage = false }: { asPage?: boolean }) => {
             Your idea deserves more than <span style={{ color: "hsl(var(--accent-blue-ink))" }}>average execution</span>.
           </Heading>
           <p className="text-muted-foreground leading-[1.7] text-lg max-w-2xl">
-            Tell us about your project. Most clients hear back within 4 hours.
+            Tell us about your project. A real person reads every message.
           </p>
         </div>
 
@@ -123,7 +123,7 @@ const Contact = ({ asPage = false }: { asPage?: boolean }) => {
 
             <ul className="space-y-3">
               {[
-                "Response within 4 hours",
+                "A real person replies — no auto-responders",
                 "Free 30-minute strategy session",
                 "No commitment required",
               ].map((t) => (

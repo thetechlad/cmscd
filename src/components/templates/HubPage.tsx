@@ -50,7 +50,7 @@ const HubPage = ({ page }: { page: ContentPage }) => {
               const match = findPageByTitle("INDUSTRY", s.title) || findPageByTitle("SERVICE", s.title);
               const inner = (
                 <>
-                  <h2 className="display text-lg font-bold mb-3 leading-snug group-hover:text-accent-blue transition-colors">
+                  <h2 className="display text-lg font-bold mb-3 leading-snug group-hover:text-accent-blue-ink transition-colors">
                     {s.title}
                   </h2>
                   <p className="text-sm text-muted-foreground leading-[1.6] line-clamp-4">{s.body}</p>

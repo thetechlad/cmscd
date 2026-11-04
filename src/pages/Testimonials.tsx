@@ -1,5 +1,7 @@
+import { Link } from "react-router-dom";
 import Layout from "@/components/Layout";
 import Testimonials from "@/components/Testimonials";
+import { testimonials } from "@/data/testimonials";
 
 const TestimonialsPage = () => (
   <Layout title="Testimonials" description="What founders and product leaders say about working with CodersDive." path="/testimonials">
@@ -11,7 +13,18 @@ const TestimonialsPage = () => (
         </h1>
       </div>
     </section>
-    <Testimonials />
+    {testimonials.length === 0 ? (
+      <section className="bg-background section">
+        <div className="container-tight max-w-xl">
+          <p className="text-muted-foreground leading-[1.7] mb-6">
+            We're still collecting testimonials we have permission to publish. In the meantime, see our case studies for real project outcomes.
+          </p>
+          <Link to="/portfolio" className="link-blue">View our work</Link>
+        </div>
+      </section>
+    ) : (
+      <Testimonials />
+    )}
   </Layout>
 );
 

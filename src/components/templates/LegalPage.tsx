@@ -38,7 +38,7 @@ const LegalPage = ({ page }: { page: ContentPage }) => {
                   <li key={s.title}>
                     <a
                       href={`#${slugify(s.title)}`}
-                      className="text-muted-foreground hover:text-accent-blue transition-colors block leading-snug"
+                      className="text-muted-foreground hover:text-accent-blue-ink transition-colors block leading-snug"
                     >
                       {s.title}
                     </a>

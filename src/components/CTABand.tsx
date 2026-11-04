@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, ArrowUpRight, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import Reveal from "./Reveal";
 
 const CTABand = () => (
@@ -18,10 +18,6 @@ const CTABand = () => (
 
         <div className="relative grid lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-8">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/40 border border-primary/15 mb-6">
-              <Sparkles className="w-3.5 h-3.5 text-primary" />
-              <span className="text-[11px] uppercase tracking-[0.15em] text-primary font-semibold">Booking Q3 · 2 slots left</span>
-            </div>
             <h2 className="display text-[32px] md:text-[44px] lg:text-[56px] font-bold leading-[1.05] mb-5 text-primary">
 What could you stop doing <br className="hidden md:block" />
               manually next month?
@@ -39,7 +35,7 @@ What could you stop doing <br className="hidden md:block" />
               <ArrowUpRight className="w-4 h-4" />
               View Our Work
             </Link>
-            <div className="text-center text-xs text-primary/70 mt-1">Reply within 4 hours · Mon–Fri</div>
+            <div className="text-center text-xs text-primary/70 mt-1">No auto-responders · Mon–Fri</div>
           </div>
         </div>
       </div>

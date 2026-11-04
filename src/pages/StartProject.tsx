@@ -48,7 +48,7 @@ const PRIORITY_OPTIONS = [
   "Dedicated team",
 ];
 const TIMELINES = ["ASAP", "1–3 months", "3–6 months", "Just exploring"];
-const BUDGETS = ["Not sure yet", "< $25k", "$25k – $75k", "$75k – $150k", "$150k+"];
+const BUDGETS = ["Not sure yet", "< $3k", "$3k – $15k", "$15k – $50k", "$50k+"];
 
 const STEPS = ["Context", "Stage", "Priorities", "Scope", "Contact"];
 

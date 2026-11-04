@@ -87,6 +87,7 @@ const COMPANY_ITEMS: NavLink[] = [
   { label: "About", to: "/about", desc: "Who we are and how we think" },
   { label: "How We Work", to: "/how-we-work", desc: "Our delivery process" },
   { label: "Engagement Models", to: "/engagement-models", desc: "Ways to work with us" },
+  { label: "Agency Partnerships", to: "/agencies", desc: "White-label development for your clients" },
   { label: "Technology Stack", to: "/technology-stack", desc: "Tools and platforms" },
   { label: "AI-First Engineering", to: "/ai-first", desc: "Where AI helps, where humans stay accountable" },
   { label: "Careers", to: "/careers", desc: "Build with us" },
@@ -204,6 +205,9 @@ const Header = () => {
           <Link to="/insights" className={navBtn} onMouseEnter={() => openMega(null)}>
             Insights
           </Link>
+          <Link to="/#pricing" className={navBtn} onMouseEnter={() => openMega(null)}>
+            Pricing
+          </Link>
           <button
             className={navBtn}
             aria-expanded={mega === "company"}
@@ -213,6 +217,9 @@ const Header = () => {
           >
             Company <ChevronDown className={`w-3 h-3 opacity-60 transition-transform ${mega === "company" ? "rotate-180" : ""}`} />
           </button>
+          <Link to="/contact" className={navBtn} onMouseEnter={() => openMega(null)}>
+            Contact
+          </Link>
         </nav>
 
         <div className="flex items-center gap-2 shrink-0">
@@ -283,7 +290,7 @@ const ServicesMega = () => (
               <li key={it.to}>
                 <Link
                   to={it.to}
-                  className="block py-1.5 text-sm text-foreground/85 hover:text-accent-blue focus-visible:outline-none focus-visible:text-accent-blue transition-colors"
+                  className="block py-1.5 text-sm text-foreground/85 hover:text-accent-blue-ink focus-visible:outline-none focus-visible:text-accent-blue-ink transition-colors"
                 >
                   {it.label}
                 </Link>
@@ -329,7 +336,7 @@ const ListMega = ({
       <ul className={`grid ${columns === 2 ? "sm:grid-cols-2" : "sm:grid-cols-2"} gap-x-6`}>
         {items.map((it) => (
           <li key={it.to}>
-            <Link to={it.to} className="block py-2 text-sm text-foreground/85 hover:text-accent-blue transition-colors">
+            <Link to={it.to} className="block py-2 text-sm text-foreground/85 hover:text-accent-blue-ink transition-colors">
               {it.label}
             </Link>
           </li>
@@ -338,7 +345,7 @@ const ListMega = ({
     </div>
     <Link to={feature.to} className="col-span-12 lg:col-span-4 rounded-2xl p-6 group" style={{ background: "hsl(var(--accent-blue-soft))" }}>
       <div className="label-eyebrow mb-4">{feature.eyebrow}</div>
-      <div className="display font-bold text-base mb-2 leading-snug group-hover:text-accent-blue transition-colors">{feature.title}</div>
+      <div className="display font-bold text-base mb-2 leading-snug group-hover:text-accent-blue-ink transition-colors">{feature.title}</div>
       <p className="text-sm text-muted-foreground mb-5">{feature.desc}</p>
       <span className="link-blue">Explore <ArrowUpRight className="w-3.5 h-3.5" /></span>
     </Link>
@@ -353,7 +360,7 @@ const MarketingMega = () => (
       <div className="grid sm:grid-cols-2 gap-1">
         {MARKETING_ITEMS.map((it) => (
           <Link key={it.to} to={it.to} className="group p-3 -mx-3 rounded-lg hover:bg-background-soft transition-colors">
-            <div className="font-semibold text-sm group-hover:text-accent-blue transition-colors">{it.label}</div>
+            <div className="font-semibold text-sm group-hover:text-accent-blue-ink transition-colors">{it.label}</div>
             {it.desc && <div className="text-xs text-muted-foreground mt-0.5">{it.desc}</div>}
           </Link>
         ))}
@@ -361,7 +368,7 @@ const MarketingMega = () => (
     </div>
     <Link to="/marketing" className="col-span-12 lg:col-span-4 rounded-2xl p-6 group flex flex-col" style={{ background: "hsl(var(--accent-blue-soft))" }}>
       <div className="label-eyebrow mb-4">Overview</div>
-      <div className="display font-bold text-base mb-2 leading-snug group-hover:text-accent-blue transition-colors">Marketing that compounds with the product</div>
+      <div className="display font-bold text-base mb-2 leading-snug group-hover:text-accent-blue-ink transition-colors">Marketing that compounds with the product</div>
       <p className="text-sm text-muted-foreground mb-5">See all three services and how they work together.</p>
       <span className="link-blue mt-auto">Explore <ArrowUpRight className="w-3.5 h-3.5" /></span>
     </Link>
@@ -376,7 +383,7 @@ const CompanyMega = () => (
       <div className="grid sm:grid-cols-2 gap-1">
         {COMPANY_ITEMS.map((it) => (
           <Link key={it.to} to={it.to} className="group p-3 -mx-3 rounded-lg hover:bg-background-soft transition-colors">
-            <div className="font-semibold text-sm group-hover:text-accent-blue transition-colors">{it.label}</div>
+            <div className="font-semibold text-sm group-hover:text-accent-blue-ink transition-colors">{it.label}</div>
             {it.desc && <div className="text-xs text-muted-foreground mt-0.5">{it.desc}</div>}
           </Link>
         ))}
@@ -416,7 +423,7 @@ const MobileNav = ({ sub, setSub }: { sub: string | null; setSub: (s: string | n
           {sub === g && (
             <div className="pb-4 grid grid-cols-1 gap-1">
               {groups[g].map((it) => (
-                <Link key={it.to + it.label} to={it.to} className="block py-2 text-sm text-muted-foreground hover:text-accent-blue">
+                <Link key={it.to + it.label} to={it.to} className="block py-2 text-sm text-muted-foreground hover:text-accent-blue-ink">
                   {it.label}
                 </Link>
               ))}
@@ -425,6 +432,8 @@ const MobileNav = ({ sub, setSub }: { sub: string | null; setSub: (s: string | n
         </div>
       ))}
       <Link to="/insights" className="block py-4 font-semibold">Insights</Link>
+      <Link to="/#pricing" className="block py-4 font-semibold">Pricing</Link>
+      <Link to="/contact" className="block py-4 font-semibold">Contact</Link>
     </div>
   );
 };

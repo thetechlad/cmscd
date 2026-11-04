@@ -261,6 +261,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://codersdive.com/agencies</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://codersdive.com/insights/ai-agents-vs-traditional-automation-what-should-your-business-build</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

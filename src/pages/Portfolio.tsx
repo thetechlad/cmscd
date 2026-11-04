@@ -83,7 +83,7 @@ const PortfolioPage = () => {
                 </div>
                 <div className="p-6 bg-card flex-1 flex flex-col">
                   <div className="text-[11px] uppercase tracking-[0.14em] text-muted-foreground font-semibold mb-2">{p.tag}</div>
-                  <div className="display text-2xl font-bold tracking-tight mb-2 group-hover:text-accent-blue transition-colors">{p.name}</div>
+                  <div className="display text-2xl font-bold tracking-tight mb-2 group-hover:text-accent-blue-ink transition-colors">{p.name}</div>
                   <p className="text-sm text-muted-foreground leading-[1.7] mb-5 flex-1">{p.summary}</p>
                   <span className="link-blue">View case study <ArrowUpRight className="w-4 h-4" /></span>
                 </div>

@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { Linkedin, Twitter, Github, ArrowRight, MessageCircle, MapPin } from "lucide-react";
 import logo from "@/assets/logo-full.png";
 
-const CAL_URL = "https://cal.com/tayyabirfan/15min";
 const EMAIL = "codersdive@gmail.com";
 const WHATSAPP_DISPLAY = "+1 (601) 907-5950";
 const WHATSAPP_URL = "https://wa.me/16019075950";
@@ -87,14 +86,9 @@ const Footer = () => (
             </li>
           </ul>
 
-          <a
-            href={CAL_URL}
-            target="_blank"
-            rel="noreferrer"
-            className="btn-blue"
-          >
+          <Link to="/start-a-project" className="btn-blue">
             Get a Free Automation Audit <ArrowRight className="w-4 h-4" />
-          </a>
+          </Link>
         </div>
 
       </div>

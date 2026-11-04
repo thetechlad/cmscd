@@ -12,7 +12,7 @@ const Breadcrumbs = ({ items }: { items: Crumb[] }) => (
       {items.map((c, i) => (
         <li key={i} className="flex items-center gap-1.5">
           {c.to ? (
-            <Link to={c.to} className="hover:text-accent-blue transition-colors">
+            <Link to={c.to} className="hover:text-accent-blue-ink transition-colors">
               {c.label}
             </Link>
           ) : (

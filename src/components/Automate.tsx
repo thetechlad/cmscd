@@ -27,7 +27,7 @@ const Automate = () => (
       <div className="reveal-child mb-10 md:mb-14 max-w-3xl">
         <div className="label-eyebrow mb-5">Automation</div>
         <h2 className="display text-[28px] md:text-[40px] lg:text-[52px] font-bold leading-[1.05]">
-          What can we <span style={{ color: "hsl(var(--accent-blue-ink))" }}>automate</span>?
+          The work your team <span style={{ color: "hsl(var(--accent-blue-ink))" }}>shouldn't</span> be doing by hand.
         </h2>
       </div>
 
@@ -35,7 +35,7 @@ const Automate = () => (
         {groups.map((g) => (
           <div key={g.title} className="reveal-child card-light p-7 group hover:-translate-y-1 transition-transform duration-500">
             <div className="w-12 h-12 rounded-xl bg-background-soft border border-border flex items-center justify-center mb-6 group-hover:bg-[hsl(var(--accent-blue-soft))] group-hover:border-[hsl(var(--accent-blue))]/30 transition-colors">
-              <g.icon className="w-5 h-5 text-foreground group-hover:text-accent-blue transition-colors" />
+              <g.icon className="w-5 h-5 text-foreground group-hover:text-accent-blue-ink transition-colors" />
             </div>
             <h3 className="display text-xl font-bold mb-5">{g.title}</h3>
             <ul className="space-y-3">

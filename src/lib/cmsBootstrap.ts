@@ -2,13 +2,14 @@
 // data modules under src/data/ so every existing consumer keeps working
 // unchanged (they already `import { blogPosts } from "@/data/blogData"` etc.
 // — those bindings just start empty and get filled in here).
-import { fetchBlogPosts, fetchBlogCategories, fetchContentPages, fetchProjects, mediaUrl } from "./strapi";
+import { fetchBlogPosts, fetchBlogCategories, fetchContentPages, fetchProjects, fetchTestimonials, mediaUrl } from "./strapi";
 import { _setBlogData, type BlogPost } from "@/data/blogData";
 import { _setContentPages, type ContentPage } from "@/data/pageData";
 import { _setProjects, type Project } from "@/data/projects";
 import { _setBlogExtra } from "@/data/blogExtra";
 import { _setBlogImages } from "@/data/blogImages";
 import { _setPageImages } from "@/data/pageImages";
+import { _setTestimonials, type Testimonial } from "@/data/testimonials";
 
 let bootstrapped: Promise<void> | null = null;
 
@@ -24,11 +25,12 @@ export function initCms(): Promise<void> {
 }
 
 async function load(): Promise<void> {
-  const [rawPosts, rawCategories, rawPages, rawProjects] = await Promise.all([
+  const [rawPosts, rawCategories, rawPages, rawProjects, rawTestimonials] = await Promise.all([
     fetchBlogPosts(),
     fetchBlogCategories(),
     fetchContentPages(),
     fetchProjects(),
+    fetchTestimonials(),
   ]);
 
   const categories = rawCategories.map((c) => ({ name: c.name, slug: c.slug }));
@@ -99,4 +101,13 @@ async function load(): Promise<void> {
     features: pr.features ?? [],
   }));
   _setProjects(projectsList);
+
+  const testimonialsList: Testimonial[] = rawTestimonials.map((t) => ({
+    quote: t.quote,
+    name: t.name,
+    role: t.role ?? "",
+    company: t.company ?? "",
+    avatar: mediaUrl(t.avatar) ?? "",
+  }));
+  _setTestimonials(testimonialsList);
 }

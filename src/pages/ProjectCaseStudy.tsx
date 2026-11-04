@@ -203,7 +203,7 @@ const ProjectCaseStudy = () => {
                   />
                 </div>
                 <div className="p-6 bg-card">
-                  <div className="display text-lg font-bold group-hover:text-accent-blue transition-colors">
+                  <div className="display text-lg font-bold group-hover:text-accent-blue-ink transition-colors">
                     {p.name}
                   </div>
                   <div className="text-sm text-muted-foreground mt-1">{p.tag}</div>

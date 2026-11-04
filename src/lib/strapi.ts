@@ -128,3 +128,16 @@ export const fetchBlogPosts = () =>
 export const fetchContentPages = () => strapiFetchAll<RawContentPage>("content-pages", "?populate=image");
 
 export const fetchProjects = () => strapiFetchAll<RawProject>("projects", "?populate=shot&populate=logo");
+
+export interface RawTestimonial {
+  id: number;
+  quote: string;
+  name: string;
+  role: string | null;
+  company: string | null;
+  avatar: { url: string } | null;
+  sortOrder: number | null;
+}
+
+export const fetchTestimonials = () =>
+  strapiFetchAll<RawTestimonial>("testimonials", "?populate=avatar&sort=sortOrder:asc");

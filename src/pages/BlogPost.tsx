@@ -200,7 +200,7 @@ const BlogPost = () => {
                       </span>
                     </div>
                     <div className="p-7 flex flex-col flex-1">
-                      <h3 className="display text-base font-bold mb-3 leading-snug group-hover:text-accent-blue transition-colors">{p.title}</h3>
+                      <h3 className="display text-base font-bold mb-3 leading-snug group-hover:text-accent-blue-ink transition-colors">{p.title}</h3>
                       <p className="text-sm text-muted-foreground leading-[1.7] flex-1">{p.excerpt}</p>
                       <div className="mt-6 pt-5 border-t border-border text-xs text-muted-foreground flex items-center justify-between">
                         <span>{p.date}</span>

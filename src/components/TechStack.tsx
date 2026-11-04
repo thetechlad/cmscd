@@ -45,7 +45,7 @@ const TechStack = () => {
           {tabs[active].map((t) => (
             <span
               key={t}
-              className="inline-flex items-center gap-2 px-5 h-11 rounded-full bg-card border border-border text-sm font-medium text-foreground hover:border-[hsl(var(--accent-blue))] hover:text-accent-blue transition-all"
+              className="inline-flex items-center gap-2 px-5 h-11 rounded-full bg-card border border-border text-sm font-medium text-foreground hover:border-[hsl(var(--accent-blue))] hover:text-accent-blue-ink transition-all"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-foreground/40" />
               {t}

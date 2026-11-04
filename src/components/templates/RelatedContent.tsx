@@ -45,7 +45,7 @@ const RelatedContent = ({ currentUrl }: { currentUrl: string }) => {
               <div className="text-[11px] uppercase tracking-[0.12em] text-accent-blue-ink font-medium mb-4">
                 {c.kind}
               </div>
-              <div className="display text-lg font-bold leading-snug mb-2 group-hover:text-accent-blue transition-colors">
+              <div className="display text-lg font-bold leading-snug mb-2 group-hover:text-accent-blue-ink transition-colors">
                 {c.title}
               </div>
               <p className="text-sm text-muted-foreground leading-[1.6] line-clamp-3">{c.desc}</p>

@@ -21,7 +21,7 @@ const Services = () => (
           Every layer of your product, handled.
         </h2>
         <p className="text-muted-foreground leading-[1.7] max-w-xl">
-          From the first line of code to the infrastructure that keeps it running. We do it all, under one roof.
+          Web, mobile, AI, cloud, design, growth — one team across the stack, so nothing gets lost between handoffs.
         </p>
       </div>
 
@@ -29,7 +29,7 @@ const Services = () => (
         {services.map((s) => (
           <div key={s.title} className="reveal-child card-light p-8 group">
             <div className="w-11 h-11 rounded-lg bg-background-soft border border-border flex items-center justify-center mb-5 group-hover:bg-[hsl(var(--accent-blue-soft))] group-hover:border-[hsl(var(--accent-blue))]/30 transition-colors">
-              <s.icon className="w-5 h-5 text-foreground group-hover:text-accent-blue transition-colors" />
+              <s.icon className="w-5 h-5 text-foreground group-hover:text-accent-blue-ink transition-colors" />
             </div>
             <h3 className="display text-lg font-bold mb-2">{s.title}</h3>
             <p className="text-sm text-muted-foreground leading-[1.7] mb-5 min-h-[44px]">{s.desc}</p>
@@ -41,9 +41,9 @@ const Services = () => (
       </div>
 
       <div className="mt-16 flex flex-col sm:flex-row items-start sm:items-center gap-4 reveal-child">
-        <p className="text-muted-foreground">Not sure where to start?</p>
-        <Link to="/contact" className="link-blue text-base">
-          Book a Free Strategy Call <ArrowRight className="w-4 h-4" />
+        <p className="text-muted-foreground">Projects start at $500. See what fits your budget.</p>
+        <Link to="/#pricing" className="link-blue text-base">
+          View pricing <ArrowRight className="w-4 h-4" />
         </Link>
       </div>
     </div>

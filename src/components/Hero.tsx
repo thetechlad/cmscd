@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Sparkles, Star, Zap } from "lucide-react";
+import { ArrowRight, Sparkles, Zap } from "lucide-react";
 import macbook from "@/assets/mockup-macbook.webp";
 import iphone from "@/assets/mockup-iphone.webp";
 
@@ -19,14 +19,6 @@ const Hero = () => {
       <div className="container-tight relative w-full py-6 md:py-10">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           <div className="lg:col-span-7">
-            {/* trust badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card border border-border shadow-sm mb-5 animate-fade-in">
-              <span className="flex items-center gap-0.5">
-                {[0,1,2,3,4].map(i => <Star key={i} className="w-3.5 h-3.5 fill-accent-blue-ink text-accent-blue-ink" />)}
-              </span>
-              <span className="text-xs font-semibold text-foreground">Trusted by 120+ founders worldwide</span>
-            </div>
-
             <h1 className="display font-bold tracking-tight leading-[1.08] text-[34px] md:text-[46px] lg:text-[60px] mb-5 word-rise">
               {headlineWords.map((w, i) => (
                 <span key={i} style={{ animationDelay: `${i * 60}ms` }}>{w}&nbsp;</span>

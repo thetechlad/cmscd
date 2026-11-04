@@ -29,7 +29,7 @@ const About = () => (
           {cards.map((c) => (
             <div key={c.title} className="reveal-child card-light p-6 group">
               <div className="w-11 h-11 rounded-lg bg-background-soft border border-border flex items-center justify-center mb-5 group-hover:bg-[hsl(var(--accent-blue-soft))] group-hover:border-[hsl(var(--accent-blue))]/30 transition-colors">
-                <c.icon className="w-5 h-5 text-foreground group-hover:text-accent-blue transition-colors" />
+                <c.icon className="w-5 h-5 text-foreground group-hover:text-accent-blue-ink transition-colors" />
               </div>
               <h3 className="display text-base font-bold mb-2">{c.title}</h3>
               <p className="text-sm text-muted-foreground leading-[1.7]">{c.body}</p>

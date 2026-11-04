@@ -18,7 +18,7 @@ interface PricingTiersProps {
 const PricingTiers = ({ heading, tiers }: PricingTiersProps) => (
   <section className="bg-background section">
     <div className="container-tight">
-      <h2 className="display text-2xl md:text-4xl font-bold leading-tight mb-10">{heading}</h2>
+      {heading && <h2 className="display text-2xl md:text-4xl font-bold leading-tight mb-10">{heading}</h2>}
       <div className={`grid gap-6 ${tiers.length === 2 ? "md:grid-cols-2 max-w-3xl" : "md:grid-cols-3"}`}>
         {tiers.map((tier) => (
           <div

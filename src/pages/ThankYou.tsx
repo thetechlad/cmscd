@@ -52,7 +52,7 @@ const ThankYou = () => {
                 {suggestions.map((p) => (
                   <Link key={p.slug} to={`/insights/${p.slug}`} className="group card-light p-5">
                     <div className="text-[11px] uppercase tracking-[0.1em] text-accent-blue-ink mb-2">{p.category}</div>
-                    <div className="display font-bold leading-snug group-hover:text-accent-blue transition-colors">{p.title}</div>
+                    <div className="display font-bold leading-snug group-hover:text-accent-blue-ink transition-colors">{p.title}</div>
                     <span className="link-blue mt-3 text-xs">Read <ArrowUpRight className="w-3 h-3" /></span>
                   </Link>
                 ))}

@@ -61,7 +61,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: "What does a project typically cost?",
-        a: "It depends on scope and complexity, but MVPs generally start in the low five figures and grow with ambition. After a short discovery call we give you a clear, itemised estimate — no vague ranges.",
+        a: "Small, well-defined work starts at $500. Most full projects fall between $3,000 and $15,000. Larger or ongoing engagements are scoped on a discovery call with no fixed ceiling.",
       },
       {
         q: "Do you require a long contract?",

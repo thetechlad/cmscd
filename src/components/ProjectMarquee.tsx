@@ -14,7 +14,7 @@ const Card = ({ shot, name, tag, slug, bg }: CardP) => (
       </div>
       <div className="absolute top-4 left-4 tag-pill !bg-white/90 !text-foreground">{tag}</div>
     </div>
-    <div className="display font-bold text-lg mt-4 px-1 group-hover:text-accent-blue transition-colors">{name}</div>
+    <div className="display font-bold text-lg mt-4 px-1 group-hover:text-accent-blue-ink transition-colors">{name}</div>
   </Link>
 );
 

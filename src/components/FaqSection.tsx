@@ -76,10 +76,10 @@ const FaqSection = ({ withHeading = true, className = "" }: Props) => {
                         aria-expanded={isOpen}
                         className="w-full flex items-start justify-between gap-4 py-5 text-left group"
                       >
-                        <span className="display text-base md:text-lg font-semibold text-foreground group-hover:text-accent-blue transition-colors">
+                        <span className="display text-base md:text-lg font-semibold text-foreground group-hover:text-accent-blue-ink transition-colors">
                           {item.q}
                         </span>
-                        <span className="shrink-0 mt-0.5 w-7 h-7 rounded-full border border-border flex items-center justify-center text-foreground group-hover:border-accent-blue group-hover:text-accent-blue transition-colors">
+                        <span className="shrink-0 mt-0.5 w-7 h-7 rounded-full border border-border flex items-center justify-center text-foreground group-hover:border-accent-blue group-hover:text-accent-blue-ink transition-colors">
                           {isOpen ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
                         </span>
                       </button>
