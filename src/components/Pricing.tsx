@@ -4,8 +4,8 @@ import PricingTiers from "./marketing/PricingTiers";
 // Three real tiers spanning the agency's actual range (small fixed-scope
 // work up through open-ended custom engagements) — replaces the old
 // 2-card layout that showed fixed $2,999/$3,999 prices while the
-// project-inquiry form implied a $25k+ minimum. See CLAUDE.md: numbers
-// here are reasonable market rates, not invented stats/results.
+// project-inquiry form implied a $25k+ minimum. Numbers here
+// are reasonable market rates.
 const tiers = [
   {
     name: "Fixed-Scope",
